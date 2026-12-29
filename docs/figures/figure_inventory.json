@@ -1,0 +1,218 @@
+[
+  {
+    "file": "fig01_dataset_overview.png",
+    "path": "docs\\figures\\fig01_dataset_overview.png"
+  },
+  {
+    "file": "fig02_correlation_heatmap.png",
+    "path": "docs\\figures\\fig02_correlation_heatmap.png"
+  },
+  {
+    "file": "fig03_feature_distributions.png",
+    "path": "docs\\figures\\fig03_feature_distributions.png"
+  },
+  {
+    "file": "fig04_diurnal_seasonal.png",
+    "path": "docs\\figures\\fig04_diurnal_seasonal.png"
+  },
+  {
+    "file": "fig05_preprocessing_pipeline.png",
+    "path": "docs\\figures\\fig05_preprocessing_pipeline.png"
+  },
+  {
+    "file": "fig06_data_splits.png",
+    "path": "docs\\figures\\fig06_data_splits.png"
+  },
+  {
+    "file": "fig07_feature_importance.png",
+    "path": "docs\\figures\\fig07_feature_importance.png"
+  },
+  {
+    "file": "fig08_physics_target.png",
+    "path": "docs\\figures\\fig08_physics_target.png"
+  },
+  {
+    "file": "fig09_model_complexity.png",
+    "path": "docs\\figures\\fig09_model_complexity.png"
+  },
+  {
+    "file": "fig10_training_curves.png",
+    "path": "docs\\figures\\fig10_training_curves.png"
+  },
+  {
+    "file": "fig11_actual_vs_predicted.png",
+    "path": "docs\\figures\\fig11_actual_vs_predicted.png"
+  },
+  {
+    "file": "fig12_error_distribution.png",
+    "path": "docs\\figures\\fig12_error_distribution.png"
+  },
+  {
+    "file": "fig13_residual_analysis.png",
+    "path": "docs\\figures\\fig13_residual_analysis.png"
+  },
+  {
+    "file": "fig14_model_comparison.png",
+    "path": "docs\\figures\\fig14_model_comparison.png"
+  },
+  {
+    "file": "fig15_cross_domain_comparison.png",
+    "path": "docs\\figures\\fig15_cross_domain_comparison.png"
+  },
+  {
+    "file": "fig16_lambda_sensitivity.png",
+    "path": "docs\\figures\\fig16_lambda_sensitivity.png"
+  },
+  {
+    "file": "fig17_multi_seed_stability.png",
+    "path": "docs\\figures\\fig17_multi_seed_stability.png"
+  },
+  {
+    "file": "fig18_gate_interpretability.png",
+    "path": "docs\\figures\\fig18_gate_interpretability.png"
+  },
+  {
+    "file": "fig19_uncertainty_quantification.png",
+    "path": "docs\\figures\\fig19_uncertainty_quantification.png"
+  },
+  {
+    "file": "fig20_regime_errors.png",
+    "path": "docs\\figures\\fig20_regime_errors.png"
+  },
+  {
+    "file": "fig21_noise_robustness.png",
+    "path": "docs\\figures\\fig21_noise_robustness.png"
+  },
+  {
+    "file": "fig23_radar_comparison.png",
+    "path": "docs\\figures\\fig23_radar_comparison.png"
+  },
+  {
+    "file": "fig24_loss_decomposition.png",
+    "path": "docs\\figures\\fig24_loss_decomposition.png"
+  },
+  {
+    "file": "fig25_metrics_table.png",
+    "path": "docs\\figures\\fig25_metrics_table.png"
+  },
+  {
+    "file": "fig26_phase_progression.png",
+    "path": "docs\\figures\\fig26_phase_progression.png"
+  },
+  {
+    "file": "fig27_audit_summary.png",
+    "path": "docs\\figures\\fig27_audit_summary.png"
+  },
+  {
+    "file": "fig28_residual_vs_ghi.png",
+    "path": "docs\\figures\\fig28_residual_vs_ghi.png"
+  },
+  {
+    "file": "fig29_ninja_actual_vs_predicted.png",
+    "path": "docs\\figures\\fig29_ninja_actual_vs_predicted.png"
+  },
+  {
+    "file": "fig30_architecture_schematic.png",
+    "path": "docs\\figures\\fig30_architecture_schematic.png"
+  },
+  {
+    "file": "fig31_workflow_schematic.png",
+    "path": "docs\\figures\\fig31_workflow_schematic.png"
+  },
+  {
+    "file": "fig32_ablation_bars.png",
+    "path": "docs\\figures\\fig32_ablation_bars.png"
+  },
+  {
+    "file": "fig33_uq_calibration.png",
+    "path": "docs\\figures\\fig33_uq_calibration.png"
+  },
+  {
+    "file": "fig34_error_analysis.png",
+    "path": "docs\\figures\\fig34_error_analysis.png"
+  },
+  {
+    "file": "fig35_error_by_regime.png",
+    "path": "docs\\figures\\fig35_error_by_regime.png"
+  },
+  {
+    "file": "fig36_interpretability_C.png",
+    "path": "docs\\figures\\fig36_interpretability_C.png"
+  },
+  {
+    "file": "fig37_interpretability_E.png",
+    "path": "docs\\figures\\fig37_interpretability_E.png"
+  },
+  {
+    "file": "fig38_correlation_heatmap_eda.png",
+    "path": "docs\\figures\\fig38_correlation_heatmap_eda.png"
+  },
+  {
+    "file": "fig39_target_distribution_eda.png",
+    "path": "docs\\figures\\fig39_target_distribution_eda.png"
+  },
+  {
+    "file": "fig40_diurnal_profile_eda.png",
+    "path": "docs\\figures\\fig40_diurnal_profile_eda.png"
+  },
+  {
+    "file": "fig41_seasonal_monthly_eda.png",
+    "path": "docs\\figures\\fig41_seasonal_monthly_eda.png"
+  },
+  {
+    "file": "fig42_multitask_ninja_diag.png",
+    "path": "docs\\figures\\fig42_multitask_ninja_diag.png"
+  },
+  {
+    "file": "fig43_multitask_nsrdb_scatter.png",
+    "path": "docs\\figures\\fig43_multitask_nsrdb_scatter.png"
+  },
+  {
+    "file": "fig44_multitask_uncertainty.png",
+    "path": "docs\\figures\\fig44_multitask_uncertainty.png"
+  },
+  {
+    "file": "fig45_exp01_lambda.png",
+    "path": "docs\\figures\\fig45_exp01_lambda.png"
+  },
+  {
+    "file": "fig46_exp02_gate_ar.png",
+    "path": "docs\\figures\\fig46_exp02_gate_ar.png"
+  },
+  {
+    "file": "fig47_exp02_gate_cd.png",
+    "path": "docs\\figures\\fig47_exp02_gate_cd.png"
+  },
+  {
+    "file": "fig48_exp03_residual.png",
+    "path": "docs\\figures\\fig48_exp03_residual.png"
+  },
+  {
+    "file": "fig49_exp04_multiseed.png",
+    "path": "docs\\figures\\fig49_exp04_multiseed.png"
+  },
+  {
+    "file": "fig50_exp05_runtime.png",
+    "path": "docs\\figures\\fig50_exp05_runtime.png"
+  },
+  {
+    "file": "fig51_exp06_importance.png",
+    "path": "docs\\figures\\fig51_exp06_importance.png"
+  },
+  {
+    "file": "fig52_exp07_pca_after.png",
+    "path": "docs\\figures\\fig52_exp07_pca_after.png"
+  },
+  {
+    "file": "fig53_exp07_pca_before.png",
+    "path": "docs\\figures\\fig53_exp07_pca_before.png"
+  },
+  {
+    "file": "fig54_exp08_regime.png",
+    "path": "docs\\figures\\fig54_exp08_regime.png"
+  },
+  {
+    "file": "fig55_exp09_noise.png",
+    "path": "docs\\figures\\fig55_exp09_noise.png"
+  }
+]

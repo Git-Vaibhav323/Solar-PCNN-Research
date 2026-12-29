@@ -19,3 +19,10 @@ artifacts/metrics/
 # Optional: keep processed data in git for reproducibility; ignore caches only
 *.log
 .ipynb_checkpoints/
+
+# JMeter results and config - excluded from repo
+jmeter/
+results/
+JMETER_GUIDE.md
+*.jmx
+*.jtl
